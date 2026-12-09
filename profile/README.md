@@ -14,9 +14,9 @@
 
 ## Who we are
 
-You're probably from DSCE, or you're just talented. Either way, you're in the right place.
+If you're here, you actually want to do something, not just be part of another network that goes nowhere.
 
-Trellis Collective is a playground for engineers: a place to build things and connect with people who are genuinely interested. It started at DSCE, and every branch is welcome, not only computer science: ECE, EEE, Mechanical, Civil and the rest have a home here too.
+Trellis Collective is a playground for engineers: a place to build things and connect with people who are genuinely interested.
 
 ## What we do
 
