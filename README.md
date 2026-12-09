@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/trellis-collective-logo-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/assets/trellis-collective-logo-dark.svg">
     <img src="profile/assets/trellis-collective-logo.svg" alt="Trellis Collective logo: a vine growing up a lattice" width="320">
   </picture>
 </p>
