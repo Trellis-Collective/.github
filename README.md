@@ -14,9 +14,9 @@
 
 ## Who we are
 
-Trellis Collective started in our college as a place for engineering students to meet, share what's working for them, and build things together. Every branch is welcome, not only computer science: ECE, EEE, Mechanical, Civil and the rest have a home here too.
+You're probably from DSCE, or you're just talented. Either way, you're in the right place.
 
-<!-- TODO: add the college name and the year we started, if you want them public. -->
+Trellis Collective is a playground for engineers: a place to build things and connect with people who are genuinely interested. It started at DSCE, and every branch is welcome, not only computer science: ECE, EEE, Mechanical, Civil and the rest have a home here too.
 
 ## What we do
 
@@ -29,6 +29,9 @@ Trellis Collective started in our college as a place for engineering students to
 | Project | What it is |
 | --- | --- |
 | 📚 [**Library**](https://github.com/Trellis-Collective/Library) | Open-source repos and websites worth learning from, organised by engineering branch and topic. |
+<!-- Founder Mode: once the repo exists, delete this line and the closing line below so the row joins the table. Check the link matches the repo name.
+| 🚀 [**Founder Mode**](https://github.com/Trellis-Collective/Founder-Mode) | Find co-founders and everything important you need to know to start a company. |
+-->
 
 The Library covers:
 
@@ -41,6 +44,9 @@ The Library covers:
 - ⭐ **Star the [Library](https://github.com/Trellis-Collective/Library)** so you can find it again.
 - ➕ **Add a repo you'd recommend.** Read the [contributing guide](https://github.com/Trellis-Collective/Library/blob/main/docs/CONTRIBUTING.md), then open a pull request.
 - 🐛 **Found a broken link or an outdated entry?** [Open an issue](https://github.com/Trellis-Collective/Library/issues).
+<!-- Founder Mode: once the repo exists, delete this line and the closing line below.
+- 🚀 **Want to start a company?** Find co-founders and the key info for getting started in [Founder Mode](https://github.com/Trellis-Collective/Founder-Mode).
+-->
 
 <!-- TODO: add how to join, e.g. a Discord, WhatsApp or college club link. -->
 
