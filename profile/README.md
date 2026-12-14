@@ -11,6 +11,7 @@
 </p>
 
 ---
+Join our whatsapp group : https://chat.whatsapp.com/BKIjQvSewIrDIEVcgwVeXL
 
 ## Who we are
 
