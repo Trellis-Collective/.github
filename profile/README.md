@@ -14,6 +14,7 @@
 <p align="center">
 <b>Join our whatsapp group : https://chat.whatsapp.com/BKIjQvSewIrDIEVcgwVeXL</b>
 </p>
+
 ## Who we are
 
 If you're here, you actually want to do something, not just be part of another network that goes nowhere.
