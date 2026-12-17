@@ -12,6 +12,7 @@
 
 ---
 <p align="center">
+<b>Visit our website : https://trellis-collective.pages.dev</b><br>
 <b>Join our whatsapp group : https://chat.whatsapp.com/BKIjQvSewIrDIEVcgwVeXL</b>
 </p>
 
