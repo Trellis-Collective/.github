@@ -50,6 +50,22 @@ The Library covers:
 
 <!-- TODO: add how to join, e.g. a Discord, WhatsApp or college club link. -->
 
+## Members
+
+<p align="center">
+  <a href="https://github.com/geekyNads" title="geekyNads"><img src="https://github.com/geekyNads.png?size=96" alt="geekyNads" width="48" height="48"></a>
+  <a href="https://github.com/nishanth-end" title="nishanth-end"><img src="https://github.com/nishanth-end.png?size=96" alt="nishanth-end" width="48" height="48"></a>
+  <a href="https://github.com/Saransh-06" title="Saransh-06"><img src="https://github.com/Saransh-06.png?size=96" alt="Saransh-06" width="48" height="48"></a>
+  <a href="https://github.com/harshittDEV" title="harshittDEV"><img src="https://github.com/harshittDEV.png?size=96" alt="harshittDEV" width="48" height="48"></a>
+  <a href="https://github.com/dataanalystram" title="dataanalystram"><img src="https://github.com/dataanalystram.png?size=96" alt="dataanalystram" width="48" height="48"></a>
+  <a href="https://github.com/hamsaraj875-del" title="hamsaraj875-del"><img src="https://github.com/hamsaraj875-del.png?size=96" alt="hamsaraj875-del" width="48" height="48"></a>
+  <a href="https://github.com/inshalnasim141-del" title="inshalnasim141-del"><img src="https://github.com/inshalnasim141-del.png?size=96" alt="inshalnasim141-del" width="48" height="48"></a>
+  <a href="https://github.com/jsoumalya" title="jsoumalya"><img src="https://github.com/jsoumalya.png?size=96" alt="jsoumalya" width="48" height="48"></a>
+  <a href="https://github.com/mayankraja284" title="mayankraja284"><img src="https://github.com/mayankraja284.png?size=96" alt="mayankraja284" width="48" height="48"></a>
+  <a href="https://github.com/MustafizAhmed-coder" title="MustafizAhmed-coder"><img src="https://github.com/MustafizAhmed-coder.png?size=96" alt="MustafizAhmed-coder" width="48" height="48"></a>
+  <a href="https://github.com/parampratiklap07-design" title="parampratiklap07-design"><img src="https://github.com/parampratiklap07-design.png?size=96" alt="parampratiklap07-design" width="48" height="48"></a>
+</p>
+
 ---
 
 <p align="center"><sub>Made by students, for students. 🌱</sub></p>
